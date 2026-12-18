@@ -1,0 +1,11 @@
+{
+  "name": "AMAN AI",
+  "packageName": "com.ghbuilder.aman_ai",
+  "webDir": "web",
+  "themeColor": "#2563eb",
+  "externalLinks": "in_app",
+  "outputFormat": "apk",
+  "buildVariant": "release",
+  "encryptAssets": false,
+  "generator": "ghbuilder"
+}
